@@ -549,7 +549,7 @@ const Renderer = {
     const t = mod.test;
     const header = this.el('header', 'lesson-header stage-' + mod.stage.toLowerCase());
     header.innerHTML = '<p class="lesson-kicker">Modul ' + mod.id + '</p><h1>' + this.esc(t.title) + '</h1>'
-      + '<p class="lesson-meta">' + t.questions.length + ' Fragen, ca. 10 Minuten. Bestanden ab ' + Progress.PASS_PERCENT + ' %.</p>';
+      + '<p class="lesson-meta">' + t.questions.length + ' Fragen, ca. 15 Minuten. Bestanden ab ' + Progress.PASS_PERCENT + ' %.</p>';
     page.appendChild(header);
 
     const prev = Progress.getTestResult(id);
@@ -592,7 +592,7 @@ const Renderer = {
       const box = this.el('section', 'test-result ' + (passed ? 'passed' : 'not-passed'));
       box.innerHTML = '<h2>' + right + ' von ' + t.questions.length + ' im ersten Versuch richtig: ' + pct + ' %</h2>'
         + (passed
-          ? '<p><strong>Bestanden.</strong> Du kennst jetzt die Grundlagen, um KI-Chats sicher und geschickt zu nutzen. Modul 2 folgt nach der Pilotphase.</p>'
+          ? '<p><strong>Bestanden.</strong> Du kannst jetzt Antworten prüfen, Texte mit Platzhaltern sicher schreiben lassen, gute Aufträge formulieren und eigene Assistenten einrichten.</p><p>Dein Auftrag für diese Woche: Richte einen Assistenten für eine Aufgabe ein, die bei dir immer wiederkehrt. In Modul 2 baut Claude dir dann kleine Werkzeuge wie einen Zufallsgenerator oder einen Timer. Modul 2 folgt nach der Pilotphase.</p>'
           : '<p>Noch nicht ganz. Schau dir die Lektionen unten noch einmal an und versuch es dann erneut. Es zählt dein bestes Ergebnis.</p>');
       const missed = [...new Set(t.questions.filter((q, i) => !results[i]).map(q => q.lessonId))];
       if (missed.length) {

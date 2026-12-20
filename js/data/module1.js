@@ -7,6 +7,9 @@
  *  - Claude Free: claude.com/pricing, support.claude.com (Projekte max. 5, Skills, kein Claude Code; ab 18 Jahren)
  *  - ChatGPT Free: learn.chatgpt.com, help.openai.com (Projekte, Datenkontrollen; GPTs werden abgeschaltet)
  *  - fobizz: live in einem Lehrkraft-Konto (KI-Chat mit Modellwahl inkl. Claude Sonnet 5.5, Eigene KI-Assistenten)
+ * Nachgeprueft am 20.12.2026 (nur oeffentliche Seiten, ohne Login): claude.com/pricing (Free: 5 Projekte, Skills,
+ *   Sonnet/Haiku; Pro 21,42 EUR/Monat), chatgpt.com/pricing (Free: Projekte), help.openai.com (Datenkontrollen,
+ *   Schalter "Das Modell für alle verbessern"). Menuepfade in Claude/fobizz NICHT neu geklickt, daher stand unveraendert.
  * HTML steht in Backtick-Strings; Anfuehrungszeichen als &bdquo; ... &ldquo;.
  */
 const MODULE1 = {
@@ -43,7 +46,7 @@ const MODULE1 = {
 <ul>
 <li><strong>Stufe A, Modul 1:</strong> KI-Chats sicher und geschickt nutzen. Geht mit fobizz, ChatGPT oder Claude, kostenlos.</li>
 <li><strong>Stufe B, Modul 2:</strong> Claude als Werkstatt: Projekte, kleine Apps, eigene Skills. Kostenlos im Browser.</li>
-<li><strong>Stufe C, Modul 3:</strong> Echte Agenten wie in der Demo. Dafür braucht es später ein Abo (Claude Pro, rund 20 US-Dollar im Monat). Den Kurs selbst gibt es kostenlos.</li>
+<li><strong>Stufe C, Modul 3:</strong> Echte Agenten wie in der Demo. Dafür braucht es später ein Abo (Claude Pro, rund 21 Euro im Monat). Den Kurs selbst gibt es kostenlos.</li>
 </ul>`,
         analogy: {
           title: 'Kochbuch oder Küchenhilfe?',
@@ -51,7 +54,8 @@ const MODULE1 = {
         }
       },
       practice: {
-        html: `<p>Dein erster Auftrag ist klein: Verschaff dir einen Zugang zu einem KI-Chat und stell ihm eine Frage zu dem, was du gerade gelernt hast. Wähle das Werkzeug, mit dem du arbeiten möchtest. Im ganzen Modul 1 kannst du bei deiner Wahl bleiben.</p>`,
+        html: `<p>Dein erster Auftrag ist klein: Verschaff dir einen Zugang zu einem KI-Chat und stell ihm eine Frage zu dem, was du gerade gelernt hast. Wähle das Werkzeug, mit dem du arbeiten möchtest. Im ganzen Modul 1 kannst du bei deiner Wahl bleiben. Ersetze im Text unten vor dem Absenden [deine Fächer] durch deine Fächer.</p>
+<p><strong>Welches Werkzeug?</strong> Hat deine Schule eine fobizz-Lizenz, wähle fobizz: Du brauchst kein neues Konto. Sonst nimm Claude oder ChatGPT mit einem kostenlosen Konto. Die Klickwege in diesem Kurs beschreiben die Ansicht im Browser am Rechner. Am iPad oder in der App sehen manche Menüs etwas anders aus.</p>`,
         tools: {
           claude: `<p><strong>Claude</strong> (kostenlos, ab 18 Jahren)</p>
 <ol>
@@ -77,12 +81,12 @@ const MODULE1 = {
         prompts: [
           {
             label: 'Zum Kopieren',
-            text: 'Erkläre mir in drei Sätzen den Unterschied zwischen einem KI-Chat und einem KI-Agenten. Nutze dafür ein Beispiel aus dem Alltag einer Lehrkraft.'
+            text: 'Ich bin Lehrkraft und unterrichte [deine Fächer]. Erkläre mir in drei Sätzen den Unterschied zwischen einem KI-Chat und einem KI-Agenten. Nenne mir dann drei Aufgaben aus meinem Alltag, bei denen mir ein KI-Chat schon heute hilft, und zwei, die erst ein Agent erledigen könnte.'
           }
         ],
         checklist: [
           'Ich habe einen Zugang zu einem KI-Chat geöffnet.',
-          'Ich habe die Frage abgeschickt und die Antwort gelesen.',
+          'Ich habe [deine Fächer] ersetzt, die Frage abgeschickt und die Antwort gelesen.',
           'Ich habe die Antwort mit der Tabelle aus &bdquo;Dahinter steckt&ldquo; verglichen: Passt das zusammen?'
         ],
         stuck: [
@@ -185,7 +189,7 @@ const MODULE1 = {
         }
       },
       practice: {
-        html: `<p>Teste selbst, wie ein Modell mit Quellen umgeht. Stelle die Frage unten und prüfe danach <strong>eine</strong> der genannten Studien, zum Beispiel über eine Suche bei Google Scholar. Wenn du Zeit hast, stelle dieselbe Frage zusätzlich einem zweiten Modell und vergleiche.</p>`,
+        html: `<p>Teste selbst, wie ein Modell mit Quellen umgeht. Stelle die Frage unten und prüfe danach <strong>eine</strong> der genannten Studien, zum Beispiel über eine Suche bei Google Scholar. Gut möglich, dass alle drei Studien existieren. Dann prüf die Details wie Jahr und Zeitschrift. Stell danach die Nachfrage, wie sicher sich die KI ist, und vergleiche mit dem, was du selbst gefunden hast. Wenn du Zeit hast, stelle dieselbe Frage zusätzlich einem zweiten Modell.</p>`,
         tools: {
           claude: `<p><strong>Claude</strong>: Stelle die Frage in einem neuen Chat. Falls du unter dem Eingabefeld einen Modellnamen siehst (etwa Sonnet), kannst du dort ein anderes Modell wählen und die Frage in einem zweiten neuen Chat wiederholen. Gibt es bei dir keine Auswahl, vergleiche Claude stattdessen mit dem KI-Chat in fobizz oder mit ChatGPT.</p>`,
           fobizz: `<p><strong>fobizz</strong>: Im KI Chat unten auf das Modell-Menü (zeigt anfangs Auto) klicken, dann Mehr Modelle. Stelle die Frage mit <strong>Claude Sonnet</strong>. Für den Vergleich wiederholst du sie in einem neuen Chat mit einem Modell von OpenAI, etwa <strong>GPT-6.1 Sol</strong>.</p>`,
@@ -204,7 +208,8 @@ const MODULE1 = {
         checklist: [
           'Ich habe die Frage gestellt (und, wenn Zeit war, einem zweiten Modell).',
           'Ich habe eine genannte Studie selbst gesucht.',
-          'Ich habe mir notiert, ob die Studie stimmt, teilweise stimmt oder erfunden ist.'
+          'Ich habe mir notiert, ob die Studie stimmt, teilweise stimmt oder erfunden ist.',
+          'Ich habe die Nachfrage gestellt und verglichen: Lag die KI mit ihrer Selbsteinschätzung richtig?'
         ],
         stuck: [
           { problem: 'Das Modell weigert sich, Studien zu nennen, oder verweist nur auf Datenbanken.', fix: 'Gut so: Manche Modelle sind inzwischen vorsichtiger. Notiere das als Ergebnis. Es zeigt, dass Modelle unterschiedlich mit Unsicherheit umgehen.' },
@@ -293,7 +298,7 @@ const MODULE1 = {
       },
       concept: {
         html: `<h3>Was sind personenbezogene Daten?</h3>
-<p>Alles, womit man eine Person erkennen kann: Namen, Noten, Adressen, Geburtsdaten, Fotos. Dazu zählen auch Beschreibungen, die eindeutig auf ein Kind zeigen, etwa &bdquo;der einzige Junge im Rollstuhl in der 7b unserer Schule&ldquo;. Besonders heikel sind Angaben zu Gesundheit, Religion, Herkunft oder Förderbedarf.</p>
+<p>Alle Angaben über eine erkennbare Person: Namen, Adressen, Geburtsdaten, Fotos und alles, was du über sie schreibst, etwa ihre Noten. Dazu zählen auch Beschreibungen, die eindeutig auf ein Kind zeigen, etwa &bdquo;der einzige Junge im Rollstuhl in der 7b unserer Schule&ldquo;. Besonders heikel sind Angaben zu Gesundheit, Religion, Herkunft oder Förderbedarf.</p>
 <p><strong>Faustregel:</strong> Personenbezogene Daten von Schülerinnen, Schülern, Eltern und Kolleginnen gehören in keinen KI-Chat, auch nicht in fobizz. fobizz warnt selbst: Teile niemals persönliche Daten mit der KI.</p>
 <h3>Das Platzhalter-Prinzip</h3>
 <ol>
@@ -370,7 +375,7 @@ const MODULE1 = {
           question: 'Du hast in Claude das Training ausgeschaltet. Darfst du jetzt Namen und Noten eingeben?',
           options: [
             'Ja, denn dann werden die Daten sofort gelöscht.',
-            'Ja, aber nur Vornamen.',
+            'Nein, aber Vornamen mit Klassenangabe sind in Ordnung.',
             'Nein, die Daten landen trotzdem beim Anbieter.',
             'Ja, wenn ich die Namen nur als Datei im Anhang hochlade statt im Text.'
           ],
@@ -378,7 +383,7 @@ const MODULE1 = {
           explanation: 'Training auszuschalten bedeutet nur: Deine Chats werden nicht zum Weiterentwickeln der Modelle verwendet. Gespeichert und verarbeitet werden sie trotzdem.',
           wrongExplanations: {
             0: 'Gelöscht wird nichts sofort. Deine Chats bleiben in deinem Verlauf, bis du sie löschst, und liegen auch danach noch eine Zeit lang beim Anbieter.',
-            1: 'Auch ein Vorname kann zusammen mit Klasse und Situation eine Person erkennbar machen. Platzhalter sind sicherer.',
+            1: 'Das Nein stimmt, die Ausnahme nicht: Ein Vorname mit Klasse macht eine Person oft schon erkennbar. Platzhalter sind sicherer.',
             3: 'Eine hochgeladene Datei landet genauso beim Anbieter wie getippter Text. Für den Datenschutz macht das keinen Unterschied.'
           }
         },
@@ -439,7 +444,7 @@ const MODULE1 = {
         }
       },
       practice: {
-        html: `<p>Verwandle Stichpunkte in ein Protokoll. Nimm die Beispiel-Stichpunkte unten oder erfinde eigene: <strong>keine echten Schülerinnen, Schüler oder Kolleginnen und Kollegen</strong>, auch nicht ohne Namen. Probiere zuerst die kurze Version und dann die Version mit allen vier Zutaten. Schärfe das bessere Ergebnis anschließend mindestens einmal nach.</p>`,
+        html: `<p>Verwandle Stichpunkte in ein Protokoll. Nimm für diese Übung die Beispiel-Stichpunkte unten. Bei echten Protokollen ersetzt du vorher Namen und Kürzel durch Platzhalter wie Kollegin A und Kollege B und beschreibst Einzelfälle von Schülerinnen und Schülern nur allgemein oder lässt sie weg. Probiere zuerst die kurze Version und dann die Version mit allen vier Zutaten. Schärfe das bessere Ergebnis anschließend mindestens einmal nach.</p>`,
         tools: {
           claude: `<p><strong>Claude</strong>: Öffne zwei neue Chats, einen für die kurze und einen für die ausführliche Version. So beeinflussen sich die beiden Versuche nicht gegenseitig.</p>`,
           fobizz: `<p><strong>fobizz</strong>: Öffne zwei neue Chats im KI Chat. Tipp: Im Promptlabor von fobizz findest du fertige Prompts für Schulaufgaben. Schau dir an, wie sie aufgebaut sind. Du wirst darin oft Rolle, Kontext, Aufgabe und Format wiederfinden.</p>`,
@@ -467,7 +472,7 @@ const MODULE1 = {
         stuck: [
           { problem: 'Beide Versionen sehen fast gleich gut aus.', fix: 'Das kommt vor, gute Modelle raten oft geschickt. Achte auf Details: Steht etwas im Protokoll, das nicht in den Stichpunkten war? Genau dieses Risiko verringert die zweite Version.' },
           { problem: 'Die KI hat die Tabelle nicht als Tabelle dargestellt.', fix: 'Schreib nach: Bitte die Aufgaben als Tabelle mit drei Spalten. Beim Kopieren nach Word bleibt die Tabelle meist erhalten. Wenn nicht, hilft Einfügen ohne Formatierung und dann in Word Text in Tabelle umwandeln.' },
-          { problem: 'Ich habe eigene Stichpunkte mit Namen genommen.', fix: 'Die Namen sind jetzt beim Anbieter, Löschen macht das nicht rückgängig. Mach die Übung mit Kollegin A, Kollege B weiter und nimm künftig nur erfundene Stichpunkte. Waren echte Schülerdaten dabei, sprich nach den Vorgaben deiner Schule mit der Schulleitung oder dem Datenschutzbeauftragten.' }
+          { problem: 'Ich habe eigene Stichpunkte mit Namen genommen.', fix: 'Die Namen sind jetzt beim Anbieter, Löschen macht das nicht rückgängig. Mach die Übung mit Kollegin A, Kollege B weiter und ersetze künftig alle Namen durch Platzhalter, bevor du etwas einfügst. Waren echte Schülerdaten dabei, sprich nach den Vorgaben deiner Schule mit der Schulleitung oder dem Datenschutzbeauftragten.' }
         ]
       },
       quiz: [
@@ -591,7 +596,7 @@ const MODULE1 = {
 <li>Chat starten und die Test-Anfrage eingeben.</li>
 </ol>`,
           chatgpt: `<ol>
-<li>Links in der Seitenleiste mit der Maus auf Projekte zeigen und auf das Plus klicken.</li>
+<li>Links in der Seitenleiste neben Projekte auf das Plus klicken. Am Rechner erscheint es, sobald du mit der Maus auf Projekte zeigst.</li>
 <li>Name: Elternbriefe. Auf Projekt erstellen klicken.</li>
 <li>Im Projekt oben rechts auf die drei Punkte, dann Projekteinstellungen. Die Anweisung unten ins Feld Anweisungen einfügen und auf Speichern klicken.</li>
 <li>Im Projekt einen neuen Chat starten und die Test-Anfrage eingeben.</li>
@@ -614,7 +619,7 @@ const MODULE1 = {
         ],
         stuck: [
           { problem: 'Der Assistent hat trotzdem einen Namen erfunden.', fix: 'Ergänze die Regel in der Anweisung, zum Beispiel: Erfinde keine Namen, auch keine Beispielnamen. Speichern und in einem neuen Chat testen, denn geänderte Anweisungen gelten erst für neue Chats zuverlässig.' },
-          { problem: 'Der Assistent hält sich nicht an die Wortgrenze.', fix: 'Wortzahlen sind für eine KI nur Richtwerte, sie zählt dabei unzuverlässig. Besser wirken Angaben wie höchstens acht Sätze. Und im Chat nachschärfen: Bitte kürzer.' },
+          { problem: 'Die Briefe werden zu lang.', fix: 'Etwa acht Sätze ist für die KI nur ein Richtwert. Schreib in der Anweisung strenger: höchstens acht Sätze. Und im Chat nachschärfen: Bitte kürzer.' },
           { problem: 'Ich finde Projekte in Claude nicht.', fix: 'Projekte findest du in der linken Seitenleiste. Ist sie eingeklappt, öffne sie über das Symbol oben links. Richte das Projekt am besten am Rechner im Browser ein.' }
         ]
       },
@@ -638,12 +643,14 @@ const MODULE1 = {
         },
         {
           type: 'matching',
-          question: 'Wo richtest du in welchem Werkzeug einen Assistenten ein?',
+          question: 'Ordne zu: Was gehört wohin, wenn du einen Assistenten einrichtest?',
           pairs: [
-            { left: 'fobizz', right: 'Eigene KI-Assistenten, per Link mit Kolleginnen und Kollegen teilbar' },
-            { left: 'Claude und ChatGPT', right: 'Projekt mit Anweisungen und Dateien' }
+            { left: 'Anweisung', right: 'Ton, Format und feste Regeln, etwa: Verwende nie echte Namen.' },
+            { left: 'Hintergrundwissen', right: 'Eine Datei, etwa ein gelungener Musterbrief ohne Personendaten' },
+            { left: 'Test-Anfrage', right: 'Ein kurzer Satz, mit dem du prüfst, ob der Assistent die Regeln kennt' },
+            { left: 'Projekt', right: 'So heißt ein Assistent in Claude und ChatGPT' }
           ],
-          explanation: 'Die Namen unterscheiden sich, die Idee ist überall dieselbe: Anweisungen und Dateien einmal festlegen, dann immer wieder nutzen. Im kostenlosen Claude-Konto sind bis zu fünf Projekte möglich.'
+          explanation: 'Die Namen unterscheiden sich je nach Werkzeug (in fobizz: Eigene KI-Assistenten), die Idee ist überall dieselbe: Anweisungen und Dateien einmal festlegen, dann immer wieder nutzen. Im kostenlosen Claude-Konto sind bis zu fünf Projekte möglich.'
         },
         {
           type: 'multiple-choice',
@@ -708,19 +715,19 @@ const MODULE1 = {
       {
         lessonId: 'm1l1',
         type: 'multiple-choice',
-        question: 'Im Agenten-Beispiel greift ein Hook ein, bevor eine Datei überschrieben wird. Wer sorgt dafür, dass diese Regel greift?',
+        question: 'Ein Agent hat dir ein Programm gebaut, das Klassenlisten umwandelt. Er hat es mit Testdaten geprüft und meldet: fertig. Was tust du?',
         options: [
-          'Das Sprachmodell erinnert sich daran, weil die Regel im Prompt steht.',
-          'Die Lehrkraft muss jedes Mal selbst daran denken und nachfragen.',
-          'Die Schulleitung schaltet die Regel frei.',
-          'Das Harness führt die Regel automatisch aus.'
+          'Nichts mehr, der Agent hat das Programm ja schon getestet.',
+          'Das Programm selbst mit einer kleinen Beispielliste ausprobieren.',
+          'Den Agenten bitten, das Programm komplett neu zu bauen.',
+          'Die echte Liste in den Chat kopieren und die KI kontrollieren lassen.'
         ],
-        correct: 3,
-        explanation: 'Werkzeuge, Schleife, Erlaubnisse und Hooks gehören zum Harness. Darum kann ein Hook nicht vergessen werden.',
+        correct: 1,
+        explanation: 'Der Agent prüft sich selbst, und du prüfst das Ergebnis, bevor du es nutzt. Ein kurzer eigener Test, gerade mit Sonderfällen wie Doppelnamen, genügt oft. Erst dann kommt die echte Liste dran, ohne KI.',
         wrongExplanations: {
-          0: 'Genau das ist der Unterschied zu einer Bitte im Prompt: Das Modell könnte sie vergessen. Der Hook wird von der Software ausgeführt.',
-          1: 'Die Lehrkraft richtet den Hook einmal ein, danach greift er von selbst, wie ein Bewegungsmelder.',
-          2: 'Mit der Schulleitung hat das nichts zu tun. Es ist eine technische Regel im Programm.'
+          0: 'Die Selbstprüfung fängt viele Fehler ab, aber nicht alle. Die Verantwortung für das Ergebnis bleibt bei dir.',
+          2: 'Ein Neubau kostet Zeit und ersetzt deinen eigenen Blick nicht: Auch das neue Programm hätte dann nur der Agent geprüft.',
+          3: 'Dann landen echte Schülerdaten bei der KI. Genau das verhindert das Prinzip aus der Demo: Die KI arbeitet nur mit Testdaten.'
         }
       },
       {
@@ -871,6 +878,24 @@ const MODULE1 = {
           0: 'Das wäre immer noch jedes Mal Arbeit. Ein Assistent nimmt dir genau das ab.',
           2: 'Projekte gibt es schon im kostenlosen Claude- und ChatGPT-Konto, Assistenten in fobizz im Rahmen der Schullizenz.',
           3: 'Für Texte nach Muster brauchst du keinen Agenten. Ein Assistent reicht völlig und ist viel einfacher.'
+        }
+      },
+      {
+        lessonId: 'm1l5',
+        type: 'multiple-choice',
+        question: 'Dein Elternbrief-Assistent hat die Regel: Verwende nie echte Namen. Darfst du ihm jetzt echte Namen eintippen?',
+        options: [
+          'Ja, denn der Assistent ersetzt die Namen ja durch Platzhalter.',
+          'Ja, aber nur, wenn ich den Chat danach lösche.',
+          'Nein, was ich eintippe, ist sofort beim Anbieter.',
+          'Nein, weil der Assistent die Namen dann in der Antwort wiederholt.'
+        ],
+        correct: 2,
+        explanation: 'Die Regel formt die Antwort, sie ersetzt nicht dein Mitdenken bei der Eingabe. Platzhalter setzt du selbst, bevor du etwas abschickst.',
+        wrongExplanations: {
+          0: 'Der Assistent ersetzt die Namen nur in seiner Antwort. Deine Eingabe mit den echten Namen ist da schon beim Anbieter.',
+          1: 'Löschen hilft nicht rückwirkend: Die Daten waren beim Anbieter, sobald du sie abgeschickt hast.',
+          3: 'Das Nein stimmt, der Grund nicht: Entscheidend ist, dass deine Eingabe schon beim Anbieter ist, egal was danach in der Antwort steht.'
         }
       }
     ]

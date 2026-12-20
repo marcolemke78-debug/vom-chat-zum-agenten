@@ -54,7 +54,7 @@ const GLOSSARY = [
   },
   {
     id: 'personenbezogen', term: 'Personenbezogene Daten', stage: 'A', lessonId: 'm1l3',
-    short: 'Alle Angaben, mit denen man eine Person erkennen kann: Namen, Noten, Adressen, Fotos, auch Beschreibungen, die eindeutig auf ein Kind zeigen. Faustregel: Sie gehören in keinen KI-Chat.',
+    short: 'Alle Angaben über eine erkennbare Person: Namen, Adressen, Fotos, ihre Noten, auch Beschreibungen, die eindeutig auf ein Kind zeigen. Faustregel: Sie gehören in keinen KI-Chat.',
     analogy: 'Alles, was du auch nicht auf eine Postkarte schreiben würdest, die durch viele Hände geht.'
   },
   {
@@ -138,7 +138,7 @@ const GLOSSARY = [
   },
   {
     id: 'cowork', term: 'Cowork', stage: 'C',
-    short: 'Ein Bereich in der Claude-Desktop-App, in dem Claude Aufgaben mit deinen Dateien selbstständig erledigt, ohne Terminal. Nur mit bezahltem Abo.',
+    short: 'Die Arbeitsweise, in der Claude ganze Aufgaben mit deinen Dateien selbstständig erledigt, ohne Terminal. Anfangs ein eigener Bereich in der Desktop-App, seit Ende 2026 wird er für Pro, Max und Ultra schrittweise in die normale Chat-Oberfläche integriert. Nur mit bezahltem Abo. Stand 20.12.2026.',
     analogy: 'Wie eine Assistenz, der du einen Ordner auf den Tisch legst und sagst: Mach daraus bitte eine Übersicht.'
   }
 ];
