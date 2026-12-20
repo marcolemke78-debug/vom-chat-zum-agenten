@@ -9,7 +9,8 @@
  *  - fobizz: live in einem Lehrkraft-Konto (KI-Chat mit Modellwahl inkl. Claude Sonnet 5.5, Eigene KI-Assistenten)
  * Nachgeprueft am 20.12.2026 (nur oeffentliche Seiten, ohne Login): claude.com/pricing (Free: 5 Projekte, Skills,
  *   Sonnet/Haiku; Pro 21,42 EUR/Monat), chatgpt.com/pricing (Free: Projekte), help.openai.com (Datenkontrollen,
- *   Schalter "Das Modell für alle verbessern"). Menuepfade in Claude/fobizz NICHT neu geklickt, daher stand unveraendert.
+ *   Schalter "Das Modell für alle verbessern"). ChatGPT Free live geklickt: Projekt anlegen, Projekteinstellungen,
+ *   Datenkontrollen. Menuepfade in Claude/fobizz NICHT neu geklickt, daher stand unveraendert.
  * HTML steht in Backtick-Strings; Anfuehrungszeichen als &bdquo; ... &ldquo;.
  */
 const MODULE1 = {
@@ -598,7 +599,7 @@ const MODULE1 = {
           chatgpt: `<ol>
 <li>Links in der Seitenleiste neben Projekte auf das Plus klicken. Am Rechner erscheint es, sobald du mit der Maus auf Projekte zeigst.</li>
 <li>Name: Elternbriefe. Auf Projekt erstellen klicken.</li>
-<li>Im Projekt oben rechts auf die drei Punkte, dann Projekteinstellungen. Die Anweisung unten ins Feld Anweisungen einfügen und auf Speichern klicken.</li>
+<li>Links in der Seitenleiste neben dem Projekt auf die drei Punkte, dann Projekteinstellungen. Auf den kleinen Pfeil vor Anweisungen klicken, die Anweisung unten ins Feld einfügen und das Fenster schließen. Öffne die Projekteinstellungen danach kurz noch einmal: Steht die Anweisung noch da, ist sie gespeichert.</li>
 <li>Im Projekt einen neuen Chat starten und die Test-Anfrage eingeben.</li>
 </ol>`
         },
