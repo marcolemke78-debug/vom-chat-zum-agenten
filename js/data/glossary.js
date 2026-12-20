@@ -138,7 +138,7 @@ const GLOSSARY = [
   },
   {
     id: 'cowork', term: 'Cowork', stage: 'C',
-    short: 'Die Arbeitsweise, in der Claude ganze Aufgaben mit deinen Dateien selbstständig erledigt, ohne Terminal. Anfangs ein eigener Bereich in der Desktop-App, seit Ende 2026 wird er für Pro, Max und Ultra schrittweise in die normale Chat-Oberfläche integriert. Nur mit bezahltem Abo. Stand 20.12.2026.',
+    short: 'Die Arbeitsweise, in der Claude ganze Aufgaben mit deinen Dateien selbstständig erledigt, ohne Terminal. Anfangs ein eigener Bereich in der Desktop-App, inzwischen wird er für Pro, Max und Ultra schrittweise in die normale Chat-Oberfläche integriert. Nur mit bezahltem Abo. Stand 20.12.2026.',
     analogy: 'Wie eine Assistenz, der du einen Ordner auf den Tisch legst und sagst: Mach daraus bitte eine Übersicht.'
   }
 ];
