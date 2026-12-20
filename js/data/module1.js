@@ -55,7 +55,7 @@ const MODULE1 = {
       },
       practice: {
         html: `<p>Dein erster Auftrag ist klein: Verschaff dir einen Zugang zu einem KI-Chat und stell ihm eine Frage zu dem, was du gerade gelernt hast. Wähle das Werkzeug, mit dem du arbeiten möchtest. Im ganzen Modul 1 kannst du bei deiner Wahl bleiben. Ersetze im Text unten vor dem Absenden [deine Fächer] durch deine Fächer.</p>
-<p><strong>Welches Werkzeug?</strong> Hat deine Schule eine fobizz-Lizenz, wähle fobizz: Du brauchst kein neues Konto. Sonst nimm Claude oder ChatGPT mit einem kostenlosen Konto. Die Klickwege in diesem Kurs beschreiben die Ansicht im Browser am Rechner. Am iPad oder in der App sehen manche Menüs etwas anders aus.</p>`,
+<p><strong>Welches Werkzeug?</strong> Hat deine Schule eine fobizz-Lizenz, wähle fobizz: Du brauchst kein neues Konto. Sonst nimm Claude oder ChatGPT mit einem kostenlosen privaten Konto. Das ist für deine Arbeit in Ordnung, solange du dich an Lektion 3 hältst: keine personenbezogenen Daten, Platzhalter statt Namen. Die Klickwege in diesem Kurs beschreiben die Ansicht im Browser am Rechner. Am iPad oder in der App sehen manche Menüs etwas anders aus.</p>`,
         tools: {
           claude: `<p><strong>Claude</strong> (kostenlos, ab 18 Jahren)</p>
 <ol>
